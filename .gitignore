@@ -1,0 +1,12 @@
+# Local workspace instructions
+/AGENTS.md
+
+# Local third-party checkouts. This version was built with JUCE 9.0.7.
+/JUCE/
+/pluginval-develop/
+
+# Workspace build and IDE files
+/build/
+/.vs/
+/CMakeUserPresets.json
+__pycache__/
